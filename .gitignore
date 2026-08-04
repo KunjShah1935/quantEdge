@@ -1,0 +1,29 @@
+# Python Virtual Environment and caches
+backend/venv/
+backend/.env
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+backend/alembic/versions/*_cache.py
+
+# Node.js dependencies and builds
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# IDE and System Files
+.vscode/
+.idea/
+.project
+.metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+*.log
+logs/
