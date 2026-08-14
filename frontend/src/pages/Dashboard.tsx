@@ -28,7 +28,7 @@ export const Dashboard: React.FC = () => {
   const { data: healthData, isLoading, isError, refetch, isRefetching } = useQuery({
     queryKey: ['health'],
     queryFn: async () => {
-      const response = await axios.get('http://localhost:8000/health');
+      const response = await axios.get('http://127.0.0.1:8000/health');
       return response.data;
     },
     retry: 1,
